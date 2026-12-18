@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Student Hub Ethiopia - a simple learning space for students.">
+<title>Student Hub Ethiopia</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--gold:#fca311;--bg:#f5f7fb;--ink:#1f2937}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800}nav a{color:white;text-decoration:none;margin:0 8px;font-size:.95rem}
+.hero{padding:64px 7%;background:linear-gradient(120deg,#14213d,#2563eb);color:white}
+.hero h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;margin:0 0 14px}.hero p{max-width:650px;font-size:1.1rem}
+.btn{display:inline-block;background:var(--gold);color:#172033;text-decoration:none;font-weight:bold;padding:12px 18px;border-radius:9px;margin-top:10px}
+main{max-width:1100px;margin:auto;padding:32px 18px}.section-title{color:var(--navy);margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:22px 0 36px}
+.card{background:white;border-radius:14px;padding:22px;box-shadow:0 5px 20px #14213d12;border:1px solid #e5eaf2}
+.card h3{margin-top:0;color:var(--navy)}.emoji{font-size:2rem}
+.notice{background:#fff7e6;border-left:5px solid var(--gold);padding:16px;border-radius:8px;margin:22px 0}
+footer{background:var(--navy);color:#e5e7eb;text-align:center;padding:24px}
+.small{color:#64748b;font-size:.92rem}
+@media(max-width:600px){header{align-items:flex-start}nav{width:100%}nav a{margin:0 12px 0 0}.hero{padding:46px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">📘 Student Hub Ethiopia</div>
+  <nav><a href="#home">Home</a><a href="#subjects">Subjects</a><a href="#resources">Resources</a><a href="#about">About</a></nav>
+</header>
+<section class="hero" id="home">
+  <h1>Learn. Grow. Succeed.</h1>
+  <p>A simple learning space for Ethiopian students. Explore subjects, build good study habits, and keep moving toward your goals.</p>
+  <a class="btn" href="#subjects">Explore learning</a>
+</section>
+<main>
+  <section id="subjects">
+    <h2 class="section-title">Explore Subjects</h2>
+    <p class="small">Choose a subject area to focus on. More lessons and notes can be added later.</p>
+    <div class="cards">
+      <article class="card"><div class="emoji">➗</div><h3>Mathematics</h3><p>Practice calculations, equations, and problem-solving.</p></article>
+      <article class="card"><div class="emoji">🌍</div><h3>Geography</h3><p>Learn about the Earth, environment, people, and places.</p></article>
+      <article class="card"><div class="emoji">📊</div><h3>Economics</h3><p>Understand markets, money, business, and the economy.</p></article>
+      <article class="card"><div class="emoji">📝</div><h3>English</h3><p>Improve grammar, vocabulary, reading, and writing.</p></article>
+    </div>
+  </section>
+  <section id="resources">
+    <h2 class="section-title">Study Resources</h2>
+    <div class="cards">
+      <article class="card"><h3>📚 Study Notes</h3><p>Organize your class notes by subject and topic.</p></article>
+      <article class="card"><h3>✅ Practice Questions</h3><p>Test your understanding with regular practice.</p></article>
+      <article class="card"><h3>🎯 Study Goals</h3><p>Set a small weekly goal and track your progress.</p></article>
+    </div>
+    <div class="notice"><strong>Study tip:</strong> Study one topic at a time, take short breaks, and review what you learned.</div>
+  </section>
+  <section id="about">
+    <h2 class="section-title">About Student Hub Ethiopia</h2>
+    <p>Student Hub Ethiopia is a starter educational website designed to bring useful learning sections together in one place. It can be expanded with your own lessons, videos, notes, and contact information.</p>
+  </section>
+</main>
+<footer><strong>Student Hub Ethiopia</strong><br>Learning today, building tomorrow.<br><span class="small">© 2026 Student Hub Ethiopia</span></footer>
+</body>
+</html>
